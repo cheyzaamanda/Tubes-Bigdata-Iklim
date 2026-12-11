@@ -1,0 +1,29 @@
+timestamp,run_id,pipeline,stage,table_name,source,format,rows,cols,size_mb,duration_s,sample_ratio,status,message
+2026-12-11T05:19:22+00:00,elt_20261211_051919_58c5e1,ELT,extract_load,raw.raw_station_detail,bmkg_station_csv,CSV,192,9,0.015,0.051,1.0,SUCCESS,Loaded raw station CSV via COPY
+2026-12-11T05:19:26+00:00,elt_20261211_051919_58c5e1,ELT,extract_load,raw.raw_climate_data,bmkg_climate_csv,CSV,592211,14,35.844,3.516,1.0,SUCCESS,"Loaded raw climate CSV via COPY (injected_dups=2946, extract_s=0.62)"
+2026-12-11T05:19:26+00:00,elt_20261211_051919_58c5e1,ELT,extract_load,raw.raw_api_elevation,open_meteo_elevation_api,JSON,192,4,0.032,1.871,1.0,SUCCESS,Fetched from Open-Meteo Elevation API & stored as JSONB
+2026-12-11T05:19:26+00:00,elt_20261211_051919_58c5e1,ELT,extract_load,raw.raw_api_provinces,emsifa_provinces_api,JSON,34,3,0.002,0.487,1.0,SUCCESS,Fetched from EMSIFA Wilayah Indonesia API & stored as JSONB
+2026-12-11T05:20:13+00:00,elt_20261211_052010_76a008,ELT,extract_load,raw.raw_station_detail,bmkg_station_csv,CSV,192,9,0.015,0.053,0.25,SUCCESS,Loaded raw station CSV via COPY
+2026-12-11T05:20:14+00:00,elt_20261211_052010_76a008,ELT,extract_load,raw.raw_climate_data,bmkg_climate_csv,CSV,148052,14,35.844,0.88,0.25,SUCCESS,"Loaded raw climate CSV via COPY (injected_dups=736, extract_s=0.50)"
+2026-12-11T05:20:14+00:00,elt_20261211_052010_76a008,ELT,extract_load,raw.raw_api_elevation,open_meteo_elevation_api,JSON,192,4,0.032,1.721,0.25,SUCCESS,Fetched from Open-Meteo Elevation API & stored as JSONB
+2026-12-11T05:20:14+00:00,elt_20261211_052010_76a008,ELT,extract_load,raw.raw_api_provinces,emsifa_provinces_api,JSON,34,3,0.002,0.471,0.25,SUCCESS,Fetched from EMSIFA Wilayah Indonesia API & stored as JSONB
+2026-12-11T05:21:02+00:00,elt_20261211_052059_b5025a,ELT,extract_load,raw.raw_station_detail,bmkg_station_csv,CSV,192,9,0.015,0.047,0.5,SUCCESS,Loaded raw station CSV via COPY
+2026-12-11T05:21:04+00:00,elt_20261211_052059_b5025a,ELT,extract_load,raw.raw_climate_data,bmkg_climate_csv,CSV,296105,14,35.844,1.717,0.5,SUCCESS,"Loaded raw climate CSV via COPY (injected_dups=1473, extract_s=0.60)"
+2026-12-11T05:21:04+00:00,elt_20261211_052059_b5025a,ELT,extract_load,raw.raw_api_elevation,open_meteo_elevation_api,JSON,192,4,0.032,2.005,0.5,SUCCESS,Fetched from Open-Meteo Elevation API & stored as JSONB
+2026-12-11T05:21:04+00:00,elt_20261211_052059_b5025a,ELT,extract_load,raw.raw_api_provinces,emsifa_provinces_api,JSON,34,3,0.002,0.495,0.5,SUCCESS,Fetched from EMSIFA Wilayah Indonesia API & stored as JSONB
+2026-12-11T05:21:22+00:00,elt_20261211_052120_9806ff,ELT,extract_load,raw.raw_station_detail,bmkg_station_csv,CSV,192,9,0.015,0.048,0.75,SUCCESS,Loaded raw station CSV via COPY
+2026-12-11T05:21:25+00:00,elt_20261211_052120_9806ff,ELT,extract_load,raw.raw_climate_data,bmkg_climate_csv,CSV,444157,14,35.844,2.564,0.75,SUCCESS,"Loaded raw climate CSV via COPY (injected_dups=2209, extract_s=0.55)"
+2026-12-11T05:21:25+00:00,elt_20261211_052120_9806ff,ELT,extract_load,raw.raw_api_elevation,open_meteo_elevation_api,JSON,192,4,0.032,1.886,0.75,SUCCESS,Fetched from Open-Meteo Elevation API & stored as JSONB
+2026-12-11T05:21:25+00:00,elt_20261211_052120_9806ff,ELT,extract_load,raw.raw_api_provinces,emsifa_provinces_api,JSON,34,3,0.002,0.473,0.75,SUCCESS,Fetched from EMSIFA Wilayah Indonesia API & stored as JSONB
+2026-12-11T05:21:50+00:00,elt_20261211_052147_a13f2e,ELT,extract_load,raw.raw_station_detail,bmkg_station_csv,CSV,192,9,0.015,0.048,1.0,SUCCESS,Loaded raw station CSV via COPY
+2026-12-11T05:21:53+00:00,elt_20261211_052147_a13f2e,ELT,extract_load,raw.raw_climate_data,bmkg_climate_csv,CSV,592211,14,35.844,3.52,1.0,SUCCESS,"Loaded raw climate CSV via COPY (injected_dups=2946, extract_s=0.51)"
+2026-12-11T05:21:54+00:00,elt_20261211_052147_a13f2e,ELT,extract_load,raw.raw_api_elevation,open_meteo_elevation_api,JSON,192,4,0.032,1.852,1.0,SUCCESS,Fetched from Open-Meteo Elevation API & stored as JSONB
+2026-12-11T05:21:54+00:00,elt_20261211_052147_a13f2e,ELT,extract_load,raw.raw_api_provinces,emsifa_provinces_api,JSON,34,3,0.002,0.478,1.0,SUCCESS,Fetched from EMSIFA Wilayah Indonesia API & stored as JSONB
+2026-12-11T05:22:54+00:00,elt_20261211_052249_8a8dd9,ELT,extract_load,raw.raw_station_detail,bmkg_station_csv,CSV,192,9,0.015,0.048,1.0,SUCCESS,Loaded raw station CSV via COPY
+2026-12-11T05:22:57+00:00,elt_20261211_052249_8a8dd9,ELT,extract_load,raw.raw_climate_data,bmkg_climate_csv,CSV,592211,14,35.844,3.355,1.0,SUCCESS,"Loaded raw climate CSV via COPY (injected_dups=2946, extract_s=0.51)"
+2026-12-11T05:22:57+00:00,elt_20261211_052249_8a8dd9,ELT,extract_load,raw.raw_api_elevation,open_meteo_elevation_api,JSON,192,4,0.032,1.748,1.0,SUCCESS,Fetched from Open-Meteo Elevation API & stored as JSONB
+2026-12-11T05:22:57+00:00,elt_20261211_052249_8a8dd9,ELT,extract_load,raw.raw_api_provinces,emsifa_provinces_api,JSON,34,3,0.002,0.56,1.0,SUCCESS,Fetched from EMSIFA Wilayah Indonesia API & stored as JSONB
+2026-12-11T05:23:56+00:00,elt_20261211_052351_65da40,ELT,extract_load,raw.raw_station_detail,bmkg_station_csv,CSV,192,9,0.015,0.049,1.0,SUCCESS,Loaded raw station CSV via COPY
+2026-12-11T05:24:00+00:00,elt_20261211_052351_65da40,ELT,extract_load,raw.raw_climate_data,bmkg_climate_csv,CSV,592211,14,35.844,3.494,1.0,SUCCESS,"Loaded raw climate CSV via COPY (injected_dups=2946, extract_s=0.53)"
+2026-12-11T05:24:00+00:00,elt_20261211_052351_65da40,ELT,extract_load,raw.raw_api_elevation,open_meteo_elevation_api,JSON,192,4,0.032,1.725,1.0,SUCCESS,Fetched from Open-Meteo Elevation API & stored as JSONB
+2026-12-11T05:24:00+00:00,elt_20261211_052351_65da40,ELT,extract_load,raw.raw_api_provinces,emsifa_provinces_api,JSON,34,3,0.002,0.457,1.0,SUCCESS,Fetched from EMSIFA Wilayah Indonesia API & stored as JSONB

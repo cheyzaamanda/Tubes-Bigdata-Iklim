@@ -1,0 +1,22 @@
+# Environment & Kredensial (WAJIB tidak di-commit)
+.env
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Dataset mentah/olahan berukuran besar (simpan terpisah / unduh sesuai README)
+data/raw/*.csv
+data/raw/*.zip
+data/raw/bmkg_csv/
+data/processed/*.csv
+data/processed/*.parquet
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
