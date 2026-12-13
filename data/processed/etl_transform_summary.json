@@ -1,0 +1,47 @@
+{
+  "input_rows": 592211,
+  "duplicate_keys_removed": 2946,
+  "rows_after_cleaning": 589265,
+  "rows_after_join": 589265,
+  "station_rows": 192,
+  "missing_before": {
+    "tn": 23913,
+    "tx": 38279,
+    "tavg": 45107,
+    "rh_avg": 48189,
+    "rr": 125391,
+    "ss": 43927,
+    "ff_x": 10265,
+    "ddd_x": 13669,
+    "ff_avg": 10139,
+    "ddd_car": 0
+  },
+  "missing_after": {
+    "tn": 0,
+    "tx": 0,
+    "tavg": 0,
+    "rh_avg": 0,
+    "rr": 0,
+    "ss": 0,
+    "ff_x": 0,
+    "ddd_x": 0,
+    "ff_avg": 0
+  },
+  "join_unmatched_rows": 0,
+  "tavg_median_before": 27.2,
+  "tavg_median_after": 27.1,
+  "duration_s": 239.158,
+  "features_created": [
+    "year",
+    "month",
+    "day_of_week",
+    "quarter",
+    "is_weekend",
+    "temp_range",
+    "rain_intensity",
+    "humidity_band",
+    "wind_speed_category",
+    "elevation_band",
+    "rainy_day"
+  ]
+}

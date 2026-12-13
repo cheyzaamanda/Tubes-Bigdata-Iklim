@@ -1,0 +1,29 @@
+timestamp,pipeline,stage,source,format,rows,cols,size_mb,duration_s,status,message
+2026-12-13T04:17:49.467220+00:00,ETL,extract,bmkg_climate_csv,CSV,589265,12,35.844,0.85,SUCCESS,Raw snapshot: data\raw\etl_extract\2026-12-13\climate_data.csv
+2026-12-13T04:17:49.493984+00:00,ETL,extract,bmkg_station_csv,CSV,192,7,0.015,0.027,SUCCESS,Raw snapshot: data\raw\etl_extract\2026-12-13\station_detail.csv
+2026-12-13T04:17:49.512773+00:00,ETL,extract,open_meteo_elevation_json,JSON,192,5,0.032,0.013,SUCCESS,Raw JSON snapshot: data\raw\open_meteo_api\2026-12-11\station_elevation_raw.json
+2026-12-13T04:17:49.524318+00:00,ETL,extract,emsifa_provinces_json,JSON,34,2,0.002,0.012,SUCCESS,Raw JSON snapshot: data\raw\emsifa_api\2026-12-11\provinces_raw.json
+2026-12-13T04:23:10.337364+00:00,ETL,extract,bmkg_climate_csv,CSV,589265,12,35.844,0.913,SUCCESS,Raw snapshot: data\raw\etl_extract\2026-12-13\climate_data.csv
+2026-12-13T04:23:10.363989+00:00,ETL,extract,bmkg_station_csv,CSV,192,7,0.015,0.021,SUCCESS,Raw snapshot: data\raw\etl_extract\2026-12-13\station_detail.csv
+2026-12-13T04:23:10.430557+00:00,ETL,extract,open_meteo_elevation_json,JSON,192,5,0.032,0.002,SUCCESS,Raw JSON snapshot: data\raw\open_meteo_api\2026-12-11\station_elevation_raw.json
+2026-12-13T04:23:10.433143+00:00,ETL,extract,emsifa_provinces_json,JSON,34,2,0.002,0.001,SUCCESS,Raw JSON snapshot: data\raw\emsifa_api\2026-12-11\provinces_raw.json
+2026-12-13T04:25:44.016466+00:00,ETL,extract,bmkg_climate_csv,CSV,589265,12,35.844,0.774,SUCCESS,Raw snapshot: data\raw\etl_extract\2026-12-13\climate_data.csv
+2026-12-13T04:25:44.037781+00:00,ETL,extract,bmkg_station_csv,CSV,192,7,0.015,0.021,SUCCESS,Raw snapshot: data\raw\etl_extract\2026-12-13\station_detail.csv
+2026-12-13T04:25:44.123880+00:00,ETL,extract,open_meteo_elevation_json,JSON,192,5,0.032,0.002,SUCCESS,Raw JSON snapshot: data\raw\open_meteo_api\2026-12-11\station_elevation_raw.json
+2026-12-13T04:25:44.123880+00:00,ETL,extract,emsifa_provinces_json,JSON,34,2,0.002,0.001,SUCCESS,Raw JSON snapshot: data\raw\emsifa_api\2026-12-11\provinces_raw.json
+2026-12-13T04:30:21.141119+00:00,ETL,extract,bmkg_climate_csv,CSV,589265,12,35.844,0.591,SUCCESS,Raw snapshot: data\raw\etl_extract\2026-12-13\climate_data.csv
+2026-12-13T04:30:21.153866+00:00,ETL,extract,bmkg_station_csv,CSV,192,7,0.015,0.015,SUCCESS,Raw snapshot: data\raw\etl_extract\2026-12-13\station_detail.csv
+2026-12-13T04:30:21.258129+00:00,ETL,extract,open_meteo_elevation_json,JSON,192,5,0.032,0.002,SUCCESS,Raw JSON snapshot: data\raw\open_meteo_api\2026-12-11\station_elevation_raw.json
+2026-12-13T04:30:21.260196+00:00,ETL,extract,emsifa_provinces_json,JSON,34,2,0.002,0.001,SUCCESS,Raw JSON snapshot: data\raw\emsifa_api\2026-12-11\provinces_raw.json
+2026-12-13T04:37:07.330355+00:00,ETL,extract,bmkg_climate_csv,CSV,589265,12,35.844,0.647,SUCCESS,Raw snapshot: data\raw\etl_extract\2026-12-13\climate_data.csv
+2026-12-13T04:37:07.349186+00:00,ETL,extract,bmkg_station_csv,CSV,192,7,0.015,0.019,SUCCESS,Raw snapshot: data\raw\etl_extract\2026-12-13\station_detail.csv
+2026-12-13T04:37:07.409367+00:00,ETL,extract,open_meteo_elevation_json,JSON,192,5,0.032,0.003,SUCCESS,Raw JSON snapshot: data\raw\open_meteo_api\2026-12-11\station_elevation_raw.json
+2026-12-13T04:37:07.409367+00:00,ETL,extract,emsifa_provinces_json,JSON,34,2,0.002,0.001,SUCCESS,Raw JSON snapshot: data\raw\emsifa_api\2026-12-11\provinces_raw.json
+2026-12-13T04:46:23.106106+00:00,ETL,extract,bmkg_climate_csv,CSV,589265,12,35.844,0.606,SUCCESS,Raw snapshot: data\raw\etl_extract\2026-12-13\climate_data.csv
+2026-12-13T04:46:23.127476+00:00,ETL,extract,bmkg_station_csv,CSV,192,7,0.015,0.017,SUCCESS,Raw snapshot: data\raw\etl_extract\2026-12-13\station_detail.csv
+2026-12-13T04:46:23.183423+00:00,ETL,extract,open_meteo_elevation_json,JSON,192,5,0.032,0.002,SUCCESS,Raw JSON snapshot: data\raw\open_meteo_api\2026-12-11\station_elevation_raw.json
+2026-12-13T04:46:23.183423+00:00,ETL,extract,emsifa_provinces_json,JSON,34,2,0.002,0.001,SUCCESS,Raw JSON snapshot: data\raw\emsifa_api\2026-12-11\provinces_raw.json
+2026-12-13T04:56:20.855571+00:00,ETL,extract,bmkg_climate_csv,CSV,589265,12,35.844,0.62,SUCCESS,Raw snapshot: data\raw\etl_extract\2026-12-13\climate_data.csv
+2026-12-13T04:56:20.879848+00:00,ETL,extract,bmkg_station_csv,CSV,192,7,0.015,0.022,SUCCESS,Raw snapshot: data\raw\etl_extract\2026-12-13\station_detail.csv
+2026-12-13T04:56:20.947995+00:00,ETL,extract,open_meteo_elevation_json,JSON,192,5,0.032,0.009,SUCCESS,Raw JSON snapshot: data\raw\open_meteo_api\2026-12-11\station_elevation_raw.json
+2026-12-13T04:56:20.956219+00:00,ETL,extract,emsifa_provinces_json,JSON,34,2,0.002,0.007,SUCCESS,Raw JSON snapshot: data\raw\emsifa_api\2026-12-11\provinces_raw.json

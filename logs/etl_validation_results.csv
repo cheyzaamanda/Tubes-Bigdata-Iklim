@@ -1,0 +1,7 @@
+rule,observed,criterion,status,detail
+Uniqueness check,0,"Duplikat primary key (station_id, date) = 0",PASS,
+Null check,0,"NULL pada station_id, date, tavg, rh_avg, rr = 0",PASS,
+Range check,0,"tavg -10..50, rh_avg 0..100, rr >= 0",PASS,
+Datatype consistency,numeric tavg/rh_avg; date ISO-8601,Tipe numerik dan tanggal YYYY-MM-DD,PASS,
+Referential integrity,0,Semua station_id fakta tersedia pada dimensi stasiun,PASS,
+Distribusi data,median sebelum=27.2; sesudah=27.1; perubahan=0.37%,Perubahan median tavg <= 20% setelah cleaning (ambang operasional yang didokumentasikan),PASS,Ambang 20% adalah kriteria operasional proyek; evaluasi perubahan distribusi penuh tetap perlu dibahas di laporan.
